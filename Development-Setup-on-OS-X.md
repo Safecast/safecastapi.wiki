@@ -22,14 +22,14 @@ The instructions on [this page](http://morphocode.com/how-to-install-postgis-on-
 
 Once you have [homebrew](http://brew.sh/) installed you should be able to get running via the following steps.
 
-1. Install the packages
+First, install the packages
 
 ```
 brew install postgres
 brew install postgis
 ```
 
-2. Set up postgres
+Next, set up postgres
 
 ```sh
 # Initialize the database
@@ -45,7 +45,7 @@ export PGDATA='/usr/local/var/postgres'
 pg_ctl status
 ```
 
-3. Check postgis
+Finally check postgis
 
 ```
 createdb postgis_test
@@ -55,7 +55,7 @@ psql postgis_test
 > \q
 ```
 
-4. Create a safecast user
+And create a safecast user
 
 ```
 createuser -s safecast
