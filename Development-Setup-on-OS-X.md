@@ -31,7 +31,7 @@ brew install postgis
 
 2. Set up postgres
 
-```
+```sh
 # Initialize the database
 # (you can also remove this dir first if you need to clear out an old db)
 initdb /usr/local/var/postgres
