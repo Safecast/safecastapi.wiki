@@ -91,5 +91,6 @@ rake db:schema:load
 And now try running tests the tests
 
 ```
+rake db:test:prepare
 bundle exec rspec spec
 ```
