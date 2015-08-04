@@ -11,7 +11,7 @@ Requirements:
 Once it's set up you can install the required ruby version by running:
 
 ```sh
-$ rvm install 1.9.3
+rvm install 1.9.3
 ```
 
 Then rvm should automatically switch to 1.9.3 when you `cd` into the project directory.
@@ -19,7 +19,7 @@ Then rvm should automatically switch to 1.9.3 when you `cd` into the project dir
 **NOTE:** If this is the first time you're installing ruby and related gems, you may also need to run this to install the xcode command line tools. These will be used to compile some gems which include native extensions.
 
 ```
-> xcode-select --install
+xcode-select --install
 ```
 
 ## Installing postgres & postgis
@@ -94,3 +94,15 @@ And now try running tests the tests
 rake db:test:prepare
 bundle exec rspec spec
 ```
+
+## LibXML versions
+
+If you get a warning similar to "Nokogiri was built against LibXML" when running rake tasks, you should be able to fix it by doing the following:
+
+```
+gem uninstall -a nokogiri
+bundle config build.nokogiri --with-xml2-dir=/usr/local/opt/libxml2
+bundle install
+```
+
+This will ensure that bundler builds nokogiri against the libxml provided by homebrew.
