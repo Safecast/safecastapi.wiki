@@ -16,6 +16,12 @@ $ rvm install 1.9.3
 
 Then rvm should automatically switch to 1.9.3 when you `cd` into the project directory.
 
+**NOTE:** If this is the first time you're installing ruby and related gems, you may also need to run this to install the xcode command line tools. These will be used to compile some gems which include native extensions.
+
+```
+> xcode-select --install
+```
+
 ## Installing postgres & postgis
 
 The instructions on [this page](http://morphocode.com/how-to-install-postgis-on-mac-os-x/) seem to work well.
@@ -32,17 +38,13 @@ brew install postgis
 Next, set up postgres
 
 ```sh
-# Initialize the database
-# (you can also remove this dir first if you need to clear out an old db)
-initdb /usr/local/var/postgres
-
 # Start postgres on boot & start it now
+# (homebrew output will include these lines)
 ln -sfv /usr/local/opt/postgresql/*.plist ~/Library/LaunchAgents
 launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 
 # Check if it's running
-export PGDATA='/usr/local/var/postgres'
-pg_ctl status
+PGDATA=/usr/local/var/postgres pg_ctl status
 ```
 
 Finally check postgis
