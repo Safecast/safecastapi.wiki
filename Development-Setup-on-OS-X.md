@@ -24,6 +24,8 @@ xcode-select --install
 
 ## Installing postgres & postgis
 
+### Using Homebrew
+
 The instructions on [this page](http://morphocode.com/how-to-install-postgis-on-mac-os-x/) seem to work well.
 
 Once you have [homebrew](http://brew.sh/) installed you should be able to get running via the following steps.
@@ -46,6 +48,49 @@ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 # Check if it's running
 PGDATA=/usr/local/var/postgres pg_ctl status
 ```
+
+### Using MacPorts
+
+If you want to use MacPorts, you should install postgis first, since it will automatically install the most recent supported version of postgres.
+
+```
+sudo port install postgis2
+```
+
+Note the version of postgres that was installed (9.3 as of when this was written), and install the server package:
+
+```
+sudo port install postgresql93-server
+```
+
+At the end of the install process, MacPorts tells you what you should do to initialize Postgres and make it run at bootup: refer to it as the authoritative version. The standard command is:
+
+```
+sudo port load postgresql93-server
+```
+
+You can then create the default database:
+```
+sudo mkdir -p /opt/local/var/db/postgresql93/defaultdb
+sudo chown postgres:postgres /opt/local/var/db/postgresql93/defaultdb
+sudo su postgres -c '/opt/local/lib/postgresql93/bin/initdb -D /opt/local/var/db/postgresql93/defaultdb'
+```
+Last, add '/opt/local/lib/postgresql93/bin' to your PATH (do yourself a favor and add it in your .bashrc).
+
+```
+PATH=/opt/local/lib/postgresql92/bin/:$PATH
+```
+
+You can now start the Postgres server (it will be done automatically at the next bootup)
+
+```
+cd /
+sudo su postgres
+/opt/local/lib/postgresql93/bin/pg_ctl -D /opt/local/var/db/postgresql93/defaultdb/ -l /opt/local/var/db/postgresql93/defaultdb/server.log start
+exit
+```
+
+### Testing
 
 Finally check postgis
 
@@ -80,6 +125,14 @@ bundle install
 ```
 
 ## Setting up safecast databases
+
+Note: if you use Macports, you will have to update the path to the postgis helper scripts in 'config/database.yml' (this occurs at multiple locations in the file.
+
+```
+script_dir: /opt/local/share/postgresql93/contrib/postgis-2.1/
+```
+
+On Homebrew, you will be fine without changing anything.
 
 Now set up your local safecast databases:
 
