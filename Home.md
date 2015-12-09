@@ -1,1 +1,1 @@
-Welcome to the teamdata wiki!
+Choose a document from the sidebar on the right.
