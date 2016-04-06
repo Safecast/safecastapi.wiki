@@ -148,6 +148,18 @@ rake db:test:prepare
 bundle exec rspec spec
 ```
 
+> Note that once #214 is merged, the db setup steps will be a bit different
+
+```
+bundle exec rake db:create db:structure:load
+bundle exec rake db:bootstrap
+RAILS_ENV=test bundle exec rake db:structure:load
+bundle exec rspec spec
+bundle exec rails server
+```
+
+Once you run the `db:boostrap` task you should be able to login at http://localhost:3000/en-US/users/sign_in using username `admin@safecast.org` and password `111111`.
+
 ## LibXML versions
 
 If you get a warning similar to "Nokogiri was built against LibXML" when running rake tasks, you should be able to fix it by doing the following:
