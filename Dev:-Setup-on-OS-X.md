@@ -137,24 +137,22 @@ On Homebrew, you will be fine without changing anything.
 Now set up your local safecast databases:
 
 ```
-rake db:create:all
-rake db:schema:load
+bundle exec rake db:create db:structure:load
+bundle exec rake db:bootstrap
+RAILS_ENV=test bundle exec rake db:create db:structure:load
 ```
+
+Note that we don't use `db:test:prepare` here but instead use create/load under both the development and test environment. This is due to our use of postgis and structure.sql (as opposed to schema.rb).
 
 And now try running tests the tests
 
 ```
-rake db:test:prepare
 bundle exec rspec spec
 ```
 
-> Note that once #214 is merged, the db setup steps will be a bit different
+Then start the server
 
 ```
-bundle exec rake db:create db:structure:load
-bundle exec rake db:bootstrap
-RAILS_ENV=test bundle exec rake db:structure:load
-bundle exec rspec spec
 bundle exec rails server
 ```
 
