@@ -139,7 +139,7 @@ Now set up your local safecast databases:
 ```
 bundle exec rake db:create db:structure:load
 bundle exec rake db:bootstrap
-RAILS_ENV=test bundle exec rake db:create db:structure:load
+RAILS_ENV=test bundle exec rake db:structure:load
 ```
 
 Note that we don't use `db:test:prepare` here but instead use create/load under both the development and test environment. This is due to our use of postgis and structure.sql (as opposed to schema.rb).
