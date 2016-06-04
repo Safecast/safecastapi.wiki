@@ -1,6 +1,6 @@
 Requirements:
 
-* ruby 1.9.3
+* ruby 2.0.0
 * postgres
 * postgis
 
@@ -11,7 +11,7 @@ Requirements:
 Once it's set up you can install the required ruby version by running:
 
 ```sh
-rvm install 1.9.3
+rvm install 2.0.0
 ```
 
 Then rvm should automatically switch to 1.9.3 when you `cd` into the project directory.
@@ -169,3 +169,9 @@ bundle install
 ```
 
 This will ensure that bundler builds nokogiri against the libxml provided by homebrew.
+
+## Setting up for running locally (OSX)
+- edit (nano or other VIM editors) config/database.yml
+- remove "#" from  host: localhost
+- remove "#" from  port: 5432
+
