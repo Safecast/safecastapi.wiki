@@ -1,20 +1,20 @@
 Requirements:
 
-* ruby 2.0.0
-* postgres
-* postgis
+* Ruby 2.1.10
+* PostgreSQL
+* PostGIS
 
-## Installing ruby
+## Installing Ruby
 
 [RVM](http://rvm.io/) is recommended to get a specific ruby version.
 
 Once it's set up you can install the required ruby version by running:
 
 ```sh
-rvm install 2.0.0
+rvm install 2.1.10
 ```
 
-Then rvm should automatically switch to 1.9.3 when you `cd` into the project directory.
+Then rvm should automatically switch to 2.1.10 when you `cd` into the project directory.
 
 **NOTE:** If this is the first time you're installing ruby and related gems, you may also need to run this to install the xcode command line tools. These will be used to compile some gems which include native extensions.
 
@@ -22,7 +22,7 @@ Then rvm should automatically switch to 1.9.3 when you `cd` into the project dir
 xcode-select --install
 ```
 
-## Installing postgres & postgis
+## Installing PostgreSQL & PostGIS
 
 ### Using Homebrew
 
@@ -110,7 +110,7 @@ createuser -s safecast
 
 ## Setting up ruby libs
 
-Now cd into the project directory. This should switch you to ruby 1.9.3.
+Now cd into the project directory. This should switch you to ruby 2.1.10.
 
 If you don't have bundler already installed, do so with:
 
