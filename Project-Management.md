@@ -4,17 +4,17 @@
 
 Shows any issues which have the team's attention currently. Rotates quarterly.
 
-### [Team sync notes](https://goo.gl/z5hrbA)
+### [Sync Hangout](http://bit.ly/safecast-api-team-sync)
+
+Google hangout for weekly meeting, anyone can join.
+
+### [Sync Meeting Notes](https://goo.gl/z5hrbA)
 
 For notes during team sync and for review after the meeting
 
-### [Team calendar](https://www.google.com/calendar/embed?src=c2NoYWZmZXIubWVfM2M0OWY5Z3VxZGNsdWJxa2NjaWt1ZTF0NmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+### [Shared Calendar](https://www.google.com/calendar/embed?src=c2NoYWZmZXIubWVfM2M0OWY5Z3VxZGNsdWJxa2NjaWt1ZTF0NmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 To view or add the weekly sync to your calendar (or ask someone to add your email to the invite list).
-
-### [Team Sync Hangout](http://bit.ly/safecast-api-team-sync)
-
-Google hangout for weekly meeting, anyone can join.
 
 ---
 
