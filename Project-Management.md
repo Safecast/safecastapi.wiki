@@ -16,6 +16,8 @@ To view or add the weekly sync to your calendar (or ask someone to add your emai
 
 Google hangout for weekly meeting, anyone can join.
 
+---
+
 ## Legacy resources
 
 * [Waffle board](https://waffle.io/Safecast/Safecast) - used before github had projects, could provide some view of issue state prior to new project
