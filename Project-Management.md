@@ -18,6 +18,6 @@ Google hangout for weekly meeting, anyone can join.
 
 ---
 
-## Legacy resources
+#### Legacy resources
 
 * [Waffle board](https://waffle.io/Safecast/Safecast) - used before github had projects, could provide some view of issue state prior to new project
