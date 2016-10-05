@@ -2,7 +2,7 @@
 
 ### [Current Github Project](https://github.com/Safecast/safecastapi/projects/1)
 
-Shows any issues which have the team's attention currently. Will probably rotate quarterly.
+Shows any issues which have the team's attention currently. Rotates quarterly.
 
 ### [Team sync notes](https://goo.gl/z5hrbA)
 
