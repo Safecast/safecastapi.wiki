@@ -4,7 +4,7 @@
 
 Shows any issues which have the team's attention currently. Rotates quarterly.
 
-### [Sync Hangout](http://bit.ly/safecast-api-team-sync)
+### [Weekly Hangout](http://bit.ly/safecast-api-team-sync)
 
 Google hangout for weekly meeting, anyone can join.
 
