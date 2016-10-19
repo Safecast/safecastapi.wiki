@@ -7,6 +7,7 @@
    * Allow non-local connections from user "safecast"
      * For example, `host all safest 10.0.0.0/8 trust`
 * Create `.ruby-version` and `.ruby-gemset` with `2.1.10` and `safecastapi`
+  * TODO: add these files to repository
 
 # Creating container image
 
