@@ -6,8 +6,9 @@
    * Change to `listen_addresses = '*'` in `postgresql.conf`
    * Allow non-local connections from user "safecast"
      * For example, `host all safest 10.0.0.0/8 trust`
+* Create `.ruby-version` and `.ruby-gemset` with `2.1.10` and `safecastapi`
 
-# Create container image
+# Creating container image
 
 * Save following content as `Dockerfile` in "safecastapi" directory and run `docker build -t safecastapi/app .`
 
@@ -48,10 +49,12 @@ Removing intermediate container abcd1234efgh
 Successfully built 1234abcd5678
 ```
 
-# Execute container
+# Executing container
 
 * Execute container by run `docker run -it -p 3000:3000 -v $(pwd):/src --net=host safecastapi/app /bin/bash`.
 * Leave shell session that running container while you are working.
+  * You can run usual commands like `bundle exec rails server -b 0.0.0.0` and `bundle exec rake spec`.
 * When you want to run "rails server", you need to use `-b' option to accept non-local connection, e.g. `bundle exec rails server -b 0.0.0.0`
-  * You could use `docker exec -i <Container ID> bundle exec rails server -b 0.0.0.0` in another shell session.
-
+* You could use `docker exec` to run commands in another shell session.
+  * `docker exec -i <Container ID> bundle exec rails server -b 0.0.0.0`
+  * `docker exec -i <Container ID> bundle exec rspec spec/models/user_sper.rb`
