@@ -41,9 +41,8 @@ Next, set up postgres
 
 ```sh
 # Start postgres on boot & start it now
-# (homebrew output will include these lines)
-ln -sfv /usr/local/opt/postgresql/*.plist ~/Library/LaunchAgents
-launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
+# (homebrew output will include this line)
+brew services start postgresql
 
 # Check if it's running
 PGDATA=/usr/local/var/postgres pg_ctl status
