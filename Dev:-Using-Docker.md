@@ -5,7 +5,7 @@
   * Change setting to accept TCP connection from outside.
    * Change to `listen_addresses = '*'` in `postgresql.conf`
    * Allow non-local connections from user "safecast"
-     * For example, `host all safest 10.0.0.0/8 trust`
+     * For example, `host all safecast 10.0.0.0/8 trust`
 * Create `.ruby-version` and `.ruby-gemset` with `2.1.10` and `safecastapi`
   * TODO: add these files to repository
 
