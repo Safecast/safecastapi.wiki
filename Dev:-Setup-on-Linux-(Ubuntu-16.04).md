@@ -156,6 +156,13 @@ into this one:
 
 You have to change this line for both the development and test config (line 19 and 48)
 
+You can then run this command to avoid tracking the modificiation in the database.yml (and avoid pushing them in your next pull request - it would mess with other collaborators database settings).
+
+```sh
+git update-index --assume-unchanged config/database.yml
+
+```
+
 Now set up your local safecast databases:
 
 ```
