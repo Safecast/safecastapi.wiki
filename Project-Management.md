@@ -1,6 +1,6 @@
 ## Key resources
 
-### [Current Github Project](https://github.com/Safecast/safecastapi/projects/3)
+### [Current Github Project](https://github.com/Safecast/safecastapi/projects/4)
 
 Shows any issues which have the team's attention currently. Rotates quarterly.
 
