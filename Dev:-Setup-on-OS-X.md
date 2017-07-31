@@ -89,6 +89,16 @@ sudo su postgres
 exit
 ```
 
+### Using Postgres.app
+
+Download the [Postgres.app](https://postgresapp.com/) and move it to the Applications folder. The Postgres app comes preinstalled with PostGIS.
+
+```
+# Update the script_dir in the datbase.yml file for development. 
+# Change it back to the previous setting before commiting code. 
+script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
+```
+
 ### Testing
 
 Finally check postgis
