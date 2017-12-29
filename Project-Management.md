@@ -1,6 +1,6 @@
 ## Key resources
 
-### [Current Github Project](https://github.com/Safecast/safecastapi/projects/4)
+### [Waffle Board](https://waffle.io/Safecast/safecastapi)
 
 Shows any issues which have the team's attention currently. Rotates quarterly.
 
@@ -15,9 +15,3 @@ For notes during team sync and for review after the meeting
 ### [Shared Calendar](https://www.google.com/calendar/embed?src=c2NoYWZmZXIubWVfM2M0OWY5Z3VxZGNsdWJxa2NjaWt1ZTF0NmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 To view or add the weekly sync to your calendar (or ask someone to add your email to the invite list).
-
----
-
-#### Legacy resources
-
-* [Waffle board](https://waffle.io/Safecast/Safecast) - used before github had projects, could provide some view of issue state prior to new project
