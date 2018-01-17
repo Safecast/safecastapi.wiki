@@ -4,9 +4,9 @@
 
 Shows any issues which have the team's attention currently. Rotates quarterly.
 
-### [Weekly Hangout](http://bit.ly/safecast-api-team-sync)
+### [Weekly Zoom Sync](https://elastic.zoom.us/my/matschaffe)
 
-Google hangout for weekly meeting, anyone can join.
+Mat's zoom for weekly meeting, anyone can join.
 
 ### [Sync Meeting Notes](https://goo.gl/z5hrbA)
 
