@@ -4,7 +4,7 @@
 
 Shows any issues which have the team's attention currently. Rotates quarterly.
 
-### [Weekly Zoom Sync](https://elastic.zoom.us/my/matschaffe)
+### [Weekly Zoom Sync](https://elastic.zoom.us/my/matschaffer)
 
 Mat's zoom for weekly meeting, anyone can join.
 
