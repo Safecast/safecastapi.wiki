@@ -20,7 +20,7 @@ Data is exported every hour to s3 available via standard S3 tools. For example w
 ❯ aws s3 ls s3://safecastdata-us-west-2/ingest/prd/s3raw/2017-10-01/
 ```
 
-The format is in lines of JSON, delimited by two line feeds. The JSON objects are wrapped first with a versioning envelope, then the `payload` key in that envelope which is the payload that was posted to `ingest.safecast.org`
+The format is in lines of JSON, delimited by two line feeds. The JSON objects are wrapped first with a versioning envelope, then the `payload` key in that envelope which is the payload that was posted to ingest.safecast.org.
 
 Example:
 
