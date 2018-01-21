@@ -12,12 +12,23 @@ Complete Radiation dataset (zipped), updated daily. This is a large download.
 
 The ingest.safecast.org endpoint was developed for the new Solarcast project to support a much more flexible data model. The data stores for this app contain all the Solarcast data as well as data from pointcast and various fixed sensors.
 
-### S3 export
+### Raw S3 export
 
 Data is exported every hour to s3 available via standard S3 tools. For example with the aws cli: 
 
 ```
-aws s3 ls s3://safecastdata-us-west-2/ingest/prd/s3raw/2017-10-01/
+❯ aws s3 ls s3://safecastdata-us-west-2/ingest/prd/s3raw/2017-10-01/
+```
+
+The format is in lines of JSON, delimited by two line feeds. The JSON objects are wrapped first with a versioning envelope, then the `payload` key in that envelope which is the payload that was posted to `ingest.safecast.org`
+
+Example:
+
+```
+❯ aws s3 cp s3://safecastdata-us-west-2/ingest/prd/s3raw/2017-10-01/00/12 - | head -n4
+{"version":1,"payload":{"device":10004,"when_captured":"2017-09-30T23:12:38Z","loc_lat":34.4883,"loc_lon":136.165,"loc_alt":535,"loc_olc":"8Q6RF5Q7+8XH","lnd_7318u":2100,"dev_test":true,"service_uploaded":"2017-09-30T23:12:38Z","service_transport":"pointcast:210.142.99.156","service_md5":"f0b668c27bcd19ad316cfff6308918b6","service_handler":"i-0c65ac97805549e0d"}}
+
+{"version":1,"payload":{"device":178,"when_captured":"2017-09-30T23:12:54Z","loc_lat":37.05676,"loc_lon":-122.138336,"loc_olc":"849V3V46+PM3","lnd_7318u":46,"service_uploaded":"2017-09-30T23:12:54Z","service_transport":"ngeigie:107.161.164.166","service_md5":"94a54e3e2fc510030bc2d3a38b4206c2","service_handler":"i-051a2a353509414f0"}}
 ```
 
 ### Kibana export
