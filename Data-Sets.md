@@ -34,3 +34,9 @@ Example:
 ### Kibana export
 
 Data that comes into ingest.safecast.org is also available in kibana at https://03a7d5abd1d836ffe2772e95abc7dd25.us-west-2.aws.found.io:9243 - currently this system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
+
+### Grafana export
+
+Data that comes into ingest.safecast.org is also available in grafana as well. Dashboards are a work in progress, but see https://grafana.safecast.cc/dashboard/db/scnano-radiation for an example
+
+This is publicly browsable, or if you're added to the [Safecast](https://github.com/Safecast) github organization you can authenticate with your github account to be given write access.
