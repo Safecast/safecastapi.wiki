@@ -31,11 +31,11 @@ Example:
 {"version":1,"payload":{"device":178,"when_captured":"2017-09-30T23:12:54Z","loc_lat":37.05676,"loc_lon":-122.138336,"loc_olc":"849V3V46+PM3","lnd_7318u":46,"service_uploaded":"2017-09-30T23:12:54Z","service_transport":"ngeigie:107.161.164.166","service_md5":"94a54e3e2fc510030bc2d3a38b4206c2","service_handler":"i-051a2a353509414f0"}}
 ```
 
-### Kibana export
+### Kibana access
 
 Data that comes into ingest.safecast.org is also available in kibana at https://03a7d5abd1d836ffe2772e95abc7dd25.us-west-2.aws.found.io:9243 - currently this system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
 
-### Grafana export
+### Grafana access
 
 Data that comes into ingest.safecast.org is also available in grafana as well. Dashboards are a work in progress, but see https://grafana.safecast.cc/dashboard/db/scnano-radiation for an example
 
