@@ -17,9 +17,7 @@ Install ruby https://rubyinstaller.org/downloads/ make sure the version is at le
 
 Install https://nodejs.org/en/download/ - rails needs this to compile some javascript code
 
-# Setup
-
-## Basics
+## Final check
 
 Once you have the pieces, open a terminal and ensure you can run basic commands.
 
@@ -28,6 +26,8 @@ psql --version
 ruby --version
 node --version
 ```
+
+# Configuration
 
 ## DB
 
