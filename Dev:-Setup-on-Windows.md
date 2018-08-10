@@ -1,7 +1,6 @@
-Just notes for now. Working on getting this set up still.
+Just notes for now. Working on getting this set up still. Note if you're using Windows Pro you may be able to use the docker setup instructions instead of this doc.
 
-
-# Requiremtents
+# Requirements
 
 ## Postgres/Postgis
 
