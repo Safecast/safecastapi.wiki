@@ -16,6 +16,10 @@ Install ruby https://rubyinstaller.org/downloads/ make sure the version is at le
 
 Install https://nodejs.org/en/download/ - rails needs this to compile some javascript code
 
+## Sourcetree (or other git client)
+
+Install https://www.sourcetreeapp.com/ or other git client and use it to clone a copy of the repository from https://github.com/Safecast/safecastapi.git (or SSH endpoint if you prefer and know how to configure your ssh keys).
+
 ## Final check
 
 Once you have the pieces, open a terminal and ensure you can run basic commands.
