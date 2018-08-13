@@ -1,6 +1,10 @@
-# Radiation data (published via api.safecast.org)
+# Radiation data (via api.safecast.org)
 
 All of the Bgeigie log files are uploaded to api.safecast.org. Additional pointcast fixed radiation sensors publish data into this database.
+
+### REST API
+
+This service has a public rest API. Examples are available at https://api.safecast.org/home and Swagger definition is available at https://api.safecast.org/api_docs.json
 
 ### Daily export
 
@@ -8,7 +12,7 @@ All of the Bgeigie log files are uploaded to api.safecast.org. Additional pointc
 
 Complete Radiation dataset (zipped), updated daily. This is a large download.
 
-# Air and Radiation data (published via ingest.safecast.org)
+# Air and Radiation data (via ingest.safecast.org)
 
 The ingest.safecast.org endpoint was developed for the new Solarcast project to support a much more flexible data model. The data stores for this app contain all the Solarcast data as well as data from pointcast and various fixed sensors.
 
