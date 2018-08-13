@@ -46,13 +46,13 @@ Data that comes into ingest.safecast.org is also available in grafana as well. D
 
 This is publicly browsable, or if you're added to the [Safecast](https://github.com/Safecast) github organization you can authenticate with your github account to be given write access.
 
-## Postgres access
+### Postgres access
 
 We also have a publicly accessible postgres replica available at ingest-replica1.prd.safecast.cc
 
 This system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
 
-## SNS push
+### SNS push
 
 All ingest data also feeds through the [AWS SNS](https://aws.amazon.com/sns/) topic `arn:aws:sns:us-west-2:985752656544:ingest-measurements-prd`.
 
