@@ -1,6 +1,6 @@
 # Data published via api.safecast.org
 
-All of the Bgeigie log files are uploaded to api.safecast.org. Additional pointcast fixed sensors publish data into this database.
+All of the Bgeigie log files are uploaded to api.safecast.org. Additional pointcast fixed radiation sensors publish data into this database.
 
 ### Daily export
 
