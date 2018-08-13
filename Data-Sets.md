@@ -31,12 +31,30 @@ Example:
 {"version":1,"payload":{"device":178,"when_captured":"2017-09-30T23:12:54Z","loc_lat":37.05676,"loc_lon":-122.138336,"loc_olc":"849V3V46+PM3","lnd_7318u":46,"service_uploaded":"2017-09-30T23:12:54Z","service_transport":"ngeigie:107.161.164.166","service_md5":"94a54e3e2fc510030bc2d3a38b4206c2","service_handler":"i-051a2a353509414f0"}}
 ```
 
-### Kibana access
+### Kibana & Elasticsearch access
 
-Data that comes into ingest.safecast.org is also available in kibana at https://03a7d5abd1d836ffe2772e95abc7dd25.us-west-2.aws.found.io:9243 - currently this system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
+Data that comes into ingest.safecast.org is also available in kibana & elasticsearch at:
+
+- https://03a7d5abd1d836ffe2772e95abc7dd25.us-west-2.aws.found.io:9243 - kibana UI
+- https://40ad140d461d810ac41ed710b5c7a5b6.us-west-2.aws.found.io:9243 - elasticsearch rest endpoint
+
+This system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
 
 ### Grafana access
 
 Data that comes into ingest.safecast.org is also available in grafana as well. Dashboards are a work in progress, but see https://grafana.safecast.cc/dashboard/db/scnano-radiation for an example
 
 This is publicly browsable, or if you're added to the [Safecast](https://github.com/Safecast) github organization you can authenticate with your github account to be given write access.
+
+## Postgres access
+
+We also have a publicly accessible postgres replica available at ingest-replica1.prd.safecast.cc
+
+This system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
+
+## SNS push
+
+All ingest data also feeds through the [AWS SNS](https://aws.amazon.com/sns/) topic `arn:aws:sns:us-west-2:985752656544:ingest-measurements-prd`.
+
+If you have an endpoint you'd like to subscribe to our topic for realtime updates, we can assist with that. Please email [mat@schaffer.me](mailto:mat@schaffer.me) with information about the endpoint you would like to subscribe.
+
