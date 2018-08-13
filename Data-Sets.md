@@ -42,7 +42,7 @@ This system requires an account to access but anyone is welcome. Please email [m
 
 ### Grafana access
 
-Data that comes into ingest.safecast.org is also available in grafana as well. Dashboards are a work in progress, but see https://grafana.safecast.cc/dashboard/db/scnano-radiation for an example
+Data that comes into ingest.safecast.org is also available in grafana as well. See https://grafana.safecast.cc/dashboard/db/recent-data for an example.
 
 This is publicly browsable, or if you're added to the [Safecast](https://github.com/Safecast) github organization you can authenticate with your github account to be given write access.
 
