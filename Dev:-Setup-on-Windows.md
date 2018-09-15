@@ -2,6 +2,12 @@ Just notes for now. Working on getting this set up still. Note if you're using W
 
 # Requirements
 
+## Git
+
+This is a basic github requirement, but maybe worth mentioning. Check out the docs at https://help.github.com/articles/set-up-git/ to walk through it.
+
+We request everyone (even direct contributors) fork the main repo and submit work via pull requests. See https://help.github.com/articles/about-pull-requests/ for more info on pull requests if you're not already familiar.
+
 ## Postgres/Postgis
 
 Install Postgres from https://www.enterprisedb.com/downloads/postgres-postgresql-downloads, 9.3 should do the trick.
@@ -18,15 +24,12 @@ Install ruby https://rubyinstaller.org/downloads/ make sure the version is at le
 
 Install https://nodejs.org/en/download/ - rails needs this to compile some javascript code
 
-## Sourcetree (or other git client)
-
-Install https://www.sourcetreeapp.com/ or other git client and use it to clone a copy of the repository from https://github.com/Safecast/safecastapi.git (or SSH endpoint if you prefer and know how to configure your ssh keys).
-
 ## Final check
 
 Once you have the pieces, open a terminal and ensure you can run basic commands.
 
 ```
+git --version
 psql --version
 ruby --version
 node --version
@@ -36,15 +39,23 @@ node --version
 
 ## DB
 
-Then you'll need to create a database user. You should have a tool called `pgAdmin` available in your start menu. Use that to add a `safecast` role and specify it as a superuser.
+Then you'll need to create a database user. You should have a tool called `pgAdmin` available in your start menu. Use that to add a `safecast` role with the password also set to `safecast` and specify it as a superuser.
 
 ## Gemfile
 
 You may need some gemfile tweaks (to be added)
 
-Then try running `bundle` this should set up the gems 
+Then try running `bundle`. This should set up the gems 
 
 ## Db setup
+
+First copy the windows config over to the main location. Note, please don't check this in. At some point this file will be ignored but for now we just have to live with the outstanding changes.
+
+```
+copy config\database.yml.windows config\database.yml
+```
+
+Next create the databases and load the schema. If you see errors here, check that PostgreSQL and PostGIS are correctly installed and configured as above.
 
 ```
 bundle exec rake db:create
@@ -58,8 +69,12 @@ bundle exec rake db:structure:load RAILS_ENV=test
 bundle exec rspec spec
 ```
 
+Expect to see one failure involving a `/tmp` path. We'll fix this eventually but unfortunately the test isn't windows-compatible.
+
 ## Running server
 
 ```
 bundle exec rails server
 ```
+
+And browse to http://localhost:3000
