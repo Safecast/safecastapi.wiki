@@ -4,7 +4,9 @@ Just notes for now. Working on getting this set up still. Note if you're using W
 
 ## Postgres/Postgis
 
-Install Postgres/Postgis from https://www.enterprisedb.com/downloads/postgres-postgresql-downloads, 9.3 should do the trick.
+Install Postgres from https://www.enterprisedb.com/downloads/postgres-postgresql-downloads, 9.3 should do the trick.
+
+Once the main installation is finished, use the "Stack Builder" tool to install the PostGIS bundle (2.2.3 for PostgreSQL 9.3 should work).
 
 Once that's done you need to add the bin directory to your system path (see https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/ for some info on how to edit it). The path you want to add will be something like `C:\Program Files\PostgreSQL\9.3\bin`
 
