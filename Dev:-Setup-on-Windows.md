@@ -61,6 +61,7 @@ Next create the databases and load the schema. If you see errors here, check tha
 bundle exec rake db:create
 bundle exec rake db:structure:load
 bundle exec rake db:structure:load RAILS_ENV=test
+bundle exec rake db:bootstrap
 ```
 
 ## Running tests
