@@ -35,6 +35,38 @@ Example:
 {"version":1,"payload":{"device":178,"when_captured":"2017-09-30T23:12:54Z","loc_lat":37.05676,"loc_lon":-122.138336,"loc_olc":"849V3V46+PM3","lnd_7318u":46,"service_uploaded":"2017-09-30T23:12:54Z","service_transport":"ngeigie:107.161.164.166","service_md5":"94a54e3e2fc510030bc2d3a38b4206c2","service_handler":"i-051a2a353509414f0"}}
 ```
 
+Each device is permitted to publish their own fields but here are some of the fields expected from our [Solarcast](https://blog.safecast.org/2017/04/introducing-solarcast/) device fleet:
+
+- `when_captured`: Device timestamp when measurement was taken
+- `service_uploaded`: Device timestamp when measurement was uploaded
+- `loc_lat`: Device latitude
+- `loc_lon`: Device longitude
+- `opc_pm01_0`: Alphasense OPC-N2 air sensor, PM 1.0 (units: μg/m³)
+- `opc_pm02_5`: Alphasense OPC-N2 air sensor, PM 2.5 (units: μg/m³)
+- `opc_pm10_0`: Alphasense OPC-N2 air sensor, PM 10.0 (units: μg/m³)
+- `pms_pm01_0`: Plantower PMS5003 air sensor, PM 1.0 (units: μg/m³)
+- `pms_pm02_5`: Plantower PMS5003 air sensor, PM 2.5 (units: μg/m³)
+- `pms_pm10_0`: Plantower PMS5003 air sensor, PM 10.0 (units: μg/m³)
+- `pms2_pm01_0`: Plantower PMS5003 air sensor (secondary), PM 1.0 (units: μg/m³)
+- `pms2_pm02_5`: Plantower PMS5003 air sensor (secondary), PM 2.5 (units: μg/m³)
+- `pms2_pm10_0`: Plantower PMS5003 air sensor (secondary), PM 10.0 (units: μg/m³)
+- `lnd_712`: LND 712 radiation sensor (units: μSv/h)
+- `lnd_712u`: LND 712 radiation sensor (units: μSv/h)
+- `lnd_712c`: LND 712 radiation sensor (units: μSv/h)
+- `lnd_7318`: LND 7318 radiation sensor (units: μSv/h)
+- `lnd_7318u`: LND 7318 radiation sensor (units: μSv/h)
+- `lnd_7318c`:  LND 7318 radiation sensor (units: μSv/h)
+- `lnd_7128`: LND 7128 radiation sensor (units: μSv/h)
+- `lnd_7128ec`: LND 7128 radiation sensor (units: μSv/h)
+- `lnd_78017`:  LND 78017 radiation sensor (units: μSv/h)
+- `lnd_78017u`: LND 78017 radiation sensor (units: μSv/h)
+- `lnd_78017c`: LND 78017 radiation sensor (units: μSv/h)
+- `lnd_78017w`: LND 78017 radiation sensor (units: μSv/h)
+- `env_temp`: External temperature (units: °C)
+- `env_humid`: External humidity (units: RH%)
+- `env_press`: External air pressure (units: hPa)
+
+
 ### Kibana & Elasticsearch access
 
 Data that comes into ingest.safecast.org is also available in kibana & elasticsearch at:
