@@ -1,5 +1,5 @@
 # Dokumentation
-## Forword
+## Foreword
 The idea behind the radiation index was to display the average, the minimum and the maximum value for all the capitol cities of the G20 states. Because of several outliers in the data, a more statistic approach was used in form of the median and whiskers. The documentation will cover a short insight which files are created/altered and what are they used for.
 
 ## Extracting the data
