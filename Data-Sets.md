@@ -12,6 +12,14 @@ This service has a public rest API. Examples are available at https://api.safeca
 
 Complete Radiation dataset (zipped), updated daily. This is a large download.
 
+### Imbrogno export
+
+[Current Safecast Imbrogno Dataset](https://api.safecast.org/system/imbrogno_export.tar.gz)
+
+The Imbrogno Dataset contains data out of the following cities:
+
+Uppsala, Hong Kong, Seoul, Taipei, Amsterdam, Perth, Sydney, Honolulu and Munich
+
 # Air and Radiation data (via ingest.safecast.org)
 
 The ingest.safecast.org endpoint was developed for the new Solarcast project to support a much more flexible data model. The data stores for this app contain all the Solarcast data as well as data from pointcast and various fixed sensors.
