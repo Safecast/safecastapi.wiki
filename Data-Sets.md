@@ -14,7 +14,7 @@ Complete Radiation dataset (zipped), updated daily. This is a large download.
 
 ### Imbrogno export
 
-[Current Safecast Imbrogno Dataset](https://api.safecast.org/system/imbrogno_export.tar.gz)
+[Current Imbrogno Dataset](https://api.safecast.org/system/imbrogno_export.tar.gz)
 
 The Imbrogno Dataset contains data out of the following cities:
 
