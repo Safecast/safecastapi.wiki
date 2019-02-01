@@ -2,6 +2,8 @@
 ## Foreword
 The idea behind the radiation index was to display the average, the minimum and the maximum value for all the capitol cities of the G20 states. Because of several outliers in the data, a more statistic approach was used in form of the median and whiskers. The documentation will cover a short insight which files are created/altered and what are they used for.
 
+[Link to the Radiation Index](https://api.safecast.org/en-US/radiation_index)
+
 ## Extracting the data
 To get the data out of the database, 3 scripts are needed. All these files are currently within the scripts folder.
 ### Radiation_index_export
