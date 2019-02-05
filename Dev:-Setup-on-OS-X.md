@@ -62,7 +62,7 @@ Now cd into the project directory. This should switch you to ruby 2.1.10.
 If you don't have bundler already installed, do so with:
 
 ```
-gem install bundler
+gem install bundler --version $(tail -n1 Gemfile.lock)
 ```
 
 Then let bundler install the dependencies:
