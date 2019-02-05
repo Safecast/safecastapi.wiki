@@ -27,12 +27,6 @@ xcode-select --install
 
 Download the [Postgres.app](https://postgresapp.com/) and move it to the Applications folder. The Postgres app comes preinstalled with PostGIS.
 
-```
-# Update the script_dir in the datbase.yml file for development. 
-# But don't commit the changes back to the git repo
-script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
-```
-
 ### Using Docker
 
 See [PostgreSQL on Docker](../PostgreSQL-on-Docker) for details on using docker to run the required PostgreSQL + Postgis installation
@@ -73,13 +67,14 @@ bundle install
 
 ## Setting up safecast databases
 
-Note: if you use Macports, you will have to update the path to the postgis helper scripts in 'config/database.yml' (this occurs at multiple locations in the file.
+Note: you may need to update your `config/database.yml` to point to the appropriate postgis script directory for your postgres installation.
 
 ```
-script_dir: /opt/local/share/postgresql93/contrib/postgis-2.1/
+# Postgres.app
+script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
 ```
 
-On Homebrew, you will be fine without changing anything.
+Please don't commit the changes to this file.
 
 Now set up your local safecast databases:
 
