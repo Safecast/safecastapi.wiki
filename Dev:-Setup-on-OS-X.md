@@ -27,7 +27,11 @@ xcode-select --install
 
 Download the [Postgres.app](https://postgresapp.com/) and move it to the Applications folder. The Postgres app comes preinstalled with PostGIS.
 
-You'll want to add `psql` to your path. It should be located at `/Applications/Postgres.app/Contents/Versions/latest/bin/psql`
+You'll want to add `psql` to your path. Add something like this to your shell:
+
+```
+export PATH="/Applications/Postgres.app/Contents/Versions/latest/bin:${PATH}"
+```
 
 ### Using Docker
 
@@ -35,7 +39,13 @@ See [PostgreSQL on Docker](../PostgreSQL-on-Docker) for details on using docker 
 
 ### Testing
 
-Finally check postgis
+Create a safecast user
+
+```
+PGUSER=postgres createuser -s safecast
+```
+
+And check that the postgis extensions is available.
 
 ```
 createdb postgis_test
@@ -43,12 +53,7 @@ psql postgis_test
 > CREATE EXTENSION postgis;
 > SELECT PostGIS_Version();
 > \q
-```
-
-And create a safecast user
-
-```
-createuser -s safecast
+dropdb postgis_test
 ```
 
 ## Setting up ruby libs
@@ -69,14 +74,13 @@ bundle install
 
 ## Setting up safecast databases
 
-Note: you may need to update your `config/database.yml` to point to the appropriate postgis script directory for your postgres installation.
+Note: you may need to update your `config/database.yml` to point to the appropriate postgis script directory, host port, etc for your postgres installation. For example:
 
 ```
-# Postgres.app
 script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
 ```
 
-Please don't commit the changes to this file.
+Please don't commit any the changes to this file.
 
 Now set up your local safecast databases:
 
@@ -91,7 +95,7 @@ Note that we don't use `db:test:prepare` here but instead use create/load under 
 And now try running tests the tests
 
 ```
-bundle exec rspec spec
+bundle exec rake
 ```
 
 Then start the server
@@ -100,9 +104,11 @@ Then start the server
 bundle exec rails server
 ```
 
-Once you run the `db:boostrap` task you should be able to login at http://localhost:3000/en-US/users/sign_in using username `admin@safecast.org` and password `111111`.
+As long as you ran the `db:boostrap` previously task you should be able to login at http://localhost:3000/en-US/users/sign_in using username `admin@safecast.org` and password `111111`.
 
-## LibXML versions
+## Troubleshooting
+
+### LibXML versions
 
 If you get a warning similar to "Nokogiri was built against LibXML" when running rake tasks, you should be able to fix it by doing the following:
 
@@ -113,9 +119,3 @@ bundle install
 ```
 
 This will ensure that bundler builds nokogiri against the libxml provided by homebrew.
-
-## Setting up for running locally (OSX)
-- edit (nano or other VIM editors) config/database.yml
-- remove "#" from  host: localhost
-- remove "#" from  port: 5432
-
