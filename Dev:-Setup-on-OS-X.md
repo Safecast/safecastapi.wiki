@@ -27,6 +27,8 @@ xcode-select --install
 
 Download the [Postgres.app](https://postgresapp.com/) and move it to the Applications folder. The Postgres app comes preinstalled with PostGIS.
 
+You'll want to add `psql` to your path. It should be located at `/Applications/Postgres.app/Contents/Versions/latest/bin/psql`
+
 ### Using Docker
 
 See [PostgreSQL on Docker](../PostgreSQL-on-Docker) for details on using docker to run the required PostgreSQL + Postgis installation
