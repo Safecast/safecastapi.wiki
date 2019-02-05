@@ -1,20 +1,19 @@
 Requirements:
 
-* Ruby 2.1.10
-* PostgreSQL
-* PostGIS
+* Ruby
+* PostgreSQL 9.x with PostGIS
 
 ## Installing Ruby
 
-[RVM](http://rvm.io/) is recommended to get a specific ruby version.
+[rbenv](https://github.com/rbenv/rbenv) is recommended to get a specific ruby version.
 
 Once it's set up you can install the required ruby version by running:
 
 ```sh
-rvm install 2.1.10
+rbenv install $(cat .ruby-version)
 ```
 
-Then rvm should automatically switch to 2.1.10 when you `cd` into the project directory.
+Then rbenv should automatically switch to the proper version when you `cd` into the project directory.
 
 **NOTE:** If this is the first time you're installing ruby and related gems, you may also need to run this to install the xcode command line tools. These will be used to compile some gems which include native extensions.
 
@@ -23,71 +22,6 @@ xcode-select --install
 ```
 
 ## Installing PostgreSQL & PostGIS
-
-### Using Homebrew
-
-The instructions on [this page](http://morphocode.com/how-to-install-postgis-on-mac-os-x/) seem to work well.
-
-Once you have [homebrew](http://brew.sh/) installed you should be able to get running via the following steps.
-
-First, install the packages
-
-```
-brew install postgres
-brew install postgis
-```
-
-Next, set up postgres
-
-```sh
-# Start postgres on boot & start it now
-# (homebrew output will include this line)
-brew services start postgresql
-
-# Check if it's running
-PGDATA=/usr/local/var/postgres pg_ctl status
-```
-
-### Using MacPorts
-
-If you want to use MacPorts, you should install postgis first, since it will automatically install the most recent supported version of postgres.
-
-```
-sudo port install postgis2
-```
-
-Note the version of postgres that was installed (9.3 as of when this was written), and install the server package:
-
-```
-sudo port install postgresql93-server
-```
-
-At the end of the install process, MacPorts tells you what you should do to initialize Postgres and make it run at bootup: refer to it as the authoritative version. The standard command is:
-
-```
-sudo port load postgresql93-server
-```
-
-You can then create the default database:
-```
-sudo mkdir -p /opt/local/var/db/postgresql93/defaultdb
-sudo chown postgres:postgres /opt/local/var/db/postgresql93/defaultdb
-sudo su postgres -c '/opt/local/lib/postgresql93/bin/initdb -D /opt/local/var/db/postgresql93/defaultdb'
-```
-Last, add '/opt/local/lib/postgresql93/bin' to your PATH (do yourself a favor and add it in your .bashrc).
-
-```
-PATH=/opt/local/lib/postgresql92/bin/:$PATH
-```
-
-You can now start the Postgres server (it will be done automatically at the next bootup)
-
-```
-cd /
-sudo su postgres
-/opt/local/lib/postgresql93/bin/pg_ctl -D /opt/local/var/db/postgresql93/defaultdb/ -l /opt/local/var/db/postgresql93/defaultdb/server.log start
-exit
-```
 
 ### Using Postgres.app
 
