@@ -74,14 +74,6 @@ bundle install
 
 ## Setting up safecast databases
 
-Note: you may need to update your `config/database.yml` to point to the appropriate postgis script directory, host port, etc for your postgres installation. For example:
-
-```
-script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
-```
-
-Please don't commit any the changes to this file.
-
 Now set up your local safecast databases:
 
 ```
@@ -107,6 +99,18 @@ bundle exec rails server
 As long as you ran the `db:boostrap` previously task you should be able to login at http://localhost:3000/en-US/users/sign_in using username `admin@safecast.org` and password `111111`.
 
 ## Troubleshooting
+
+### Errors connecting to database
+
+You may need to update your `config/database.yml` to point to the appropriate postgis script directory, host port, etc for your postgres installation. For example:
+
+```
+host: localhost
+port: 5432
+script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
+```
+
+Please don't commit any the changes to this file.
 
 ### LibXML versions
 
