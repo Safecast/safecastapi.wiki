@@ -33,6 +33,10 @@ Download the [Postgres.app](https://postgresapp.com/) and move it to the Applica
 script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
 ```
 
+### Using Docker
+
+See [PostgreSQL on Docker](../PostgreSQL-on-Docker) for details on using docker to run the required PostgreSQL + Postgis installation
+
 ### Testing
 
 Finally check postgis
