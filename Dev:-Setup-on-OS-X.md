@@ -2,6 +2,7 @@ Requirements:
 
 * Ruby
 * PostgreSQL 9.x with PostGIS
+* Elasticsearch 6.x
 
 ## Installing Ruby
 
@@ -55,6 +56,10 @@ psql postgis_test
 > \q
 dropdb postgis_test
 ```
+
+## Installing elasticsearch
+
+You can install elasticsearch from [a variety of sources](https://www.elastic.co/downloads/elasticsearch), but using `docker-compose up elasticsearch` is recommended for this project.
 
 ## Setting up ruby libs
 
