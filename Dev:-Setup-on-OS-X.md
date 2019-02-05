@@ -29,7 +29,7 @@ Download the [Postgres.app](https://postgresapp.com/) and move it to the Applica
 
 ```
 # Update the script_dir in the datbase.yml file for development. 
-# Change it back to the previous setting before commiting code. 
+# But don't commit the changes back to the git repo
 script_dir: '/Applications/Postgres.app/Contents/Versions/latest/share/postgresql/contrib/postgis-2.3/'
 ```
 
