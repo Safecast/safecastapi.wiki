@@ -4,6 +4,13 @@ Requirements:
 * PostgreSQL 9.x with PostGIS
 * Elasticsearch 6.x
 
+## Clone this repo
+
+```sh
+git clone git@github.com:Safecast/safecastapi.git
+cd safecastapi
+```
+
 ## Installing Ruby
 
 [rbenv](https://github.com/rbenv/rbenv) is recommended to get a specific ruby version.
