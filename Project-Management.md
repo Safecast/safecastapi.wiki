@@ -1,8 +1,8 @@
 ## Key resources
 
-### [Waffle Board](https://waffle.io/Safecast/safecastapi)
+### [Kanban Board](https://app.zenhub.com/workspaces/safecastapi-5c91af1f7a7e856312dbd3b7/boards?repos=2851358,78696891,80119877)
 
-Shows any issues which have the team's attention currently. Rotates quarterly.
+Shows any issues which have the team's attention currently, used during the weekly sync to square up what people are working on.
 
 ### [Weekly Zoom Sync](https://elastic.zoom.us/my/matschaffer)
 
