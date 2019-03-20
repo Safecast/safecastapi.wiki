@@ -1,6 +1,6 @@
 ## Key resources
 
-### [Kanban Board](https://app.zenhub.com/workspaces/safecastapi-5c91af1f7a7e856312dbd3b7/boards?repos=2851358,78696891,80119877)
+### [Kanban Board (ZenHub)](https://app.zenhub.com/workspaces/safecastapi-5c91af1f7a7e856312dbd3b7/boards?repos=2851358,78696891,80119877)
 
 Shows any issues which have the team's attention currently, used during the weekly sync to square up what people are working on.
 
