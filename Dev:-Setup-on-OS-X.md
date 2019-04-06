@@ -70,7 +70,7 @@ You can install elasticsearch from [a variety of sources](https://www.elastic.co
 
 ## Setting up ruby libs
 
-Now cd into the project directory. This should switch you to ruby 2.1.10.
+Now cd into the project directory. Rbenv should switch you to the ruby version defined in `.ruby-version`.
 
 If you don't have bundler already installed, do so with:
 
