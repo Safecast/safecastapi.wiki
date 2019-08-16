@@ -98,5 +98,4 @@ This system requires an account to access but anyone is welcome. Please email [m
 
 All ingest data also feeds through the [AWS SNS](https://aws.amazon.com/sns/) topic `arn:aws:sns:us-west-2:985752656544:ingest-measurements-prd`.
 
-If you have an endpoint you'd like to subscribe to our topic for realtime updates, we can assist with that. Please email [mat@schaffer.me](mailto:mat@schaffer.me) with information about the endpoint you would like to subscribe.
-
+This topic is set to allow public subscriptions so simply attach an HTTP endpoint or SQS queue from your AWS console to receive points at they come in.
