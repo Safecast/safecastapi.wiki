@@ -100,4 +100,4 @@ All ingest data also feeds through this [AWS SNS](https://aws.amazon.com/sns/) t
 
 *  `arn:aws:sns:us-west-2:985752656544:ingest-measurements-prd`.
 
-This topic is set to allow public subscriptions so simply attach an HTTP endpoint or SQS queue from your AWS console to receive points at they come in.
+This topic is set to allow public subscriptions so simply attach an HTTP endpoint or SQS queue from your AWS console or CLI to receive points at they come in.
