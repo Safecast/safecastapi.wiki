@@ -43,7 +43,7 @@ export PATH="/Applications/Postgres.app/Contents/Versions/latest/bin:${PATH}"
 
 ### Using Docker
 
-See [PostgreSQL on Docker](../PostgreSQL-on-Docker) for details on using docker to run the required PostgreSQL + Postgis installation
+See [PostgreSQL on Docker](PostgreSQL-on-Docker.md) for details on using docker to run the required PostgreSQL + Postgis installation
 
 ### Testing
 
