@@ -1,90 +1,39 @@
 This setup has been tested on Fedora 30.
 
+In order to make it easier to get started and to troubleshoot environment issues, we provide a Dockerized development environment. This is the only supported development configuration; however, people who want to run the application locally can examine the `Dockerfile`s to determine what dependencies they need to install. It is also possible to use Docker for Postgres and Elasticsearch, but not for application development; this is, again, not documented below.
+
 ## Installing dependencies
-
-### Ruby build dependencies
-
-The approach varies by distribution.
-
-* On Fedora: `sudo dnf install @development-tools libffi-devel ncurses-devel openssl-devel postgis postgresql postgresql-contrib postgresql-devel readline-devel.x86_64 sqlite-devel.x86_64 zlib-devel`
-* On Debian and Ubuntu: `sudo apt-get install build-essential libffi-dev libncurses-dev libsqlite3-dev libssl-dev libreadline-dev libpq-dev postgis postgresql postgresql-contrib zlib1g-dev`
-
-### Ruby
-
-As with most Ruby projects, developers should use a version manager tool like [`rvm`](http://rvm.io/) or [`rbenv`](https://github.com/rbenv/rbenv) to manage their project's dependencies. Layering a tool like `direnv` on top of `rbenv` is also a good idea.
 
 ### Docker
 
-Follow the [Docker Engine community edition instructions for your distribution](https://docs.docker.com/install/).
+Follow the [Docker Engine community edition instructions for your operating system](https://docs.docker.com/install/).
 
 ### docker-compose
 
 Follow the [docker-compose installation instructions](https://docs.docker.com/compose/).
 
-### Project dependencies
+## Initialization
 
-`cd` into the project directory.
+The development and test databases need to be initialized; the development test database will also be pre-populated with a small amount of sample data.
 
-First, install Bundler: `gem install bundler`
+Run `bin/initialize_databases.bash` once to take care of this step.
 
-Then, let Bundler install the rest of the dependencies: `bundle install`
+## Development
 
-## Setting up safecast databases
+Some shortcut scripts have been written to ease development.
 
-You might need to update the path to the postgis helper scripts in 'config/database.yml'
-This occurs at multiple locations in the file: You need to change it for `development` and `test` config.
-(Don't touch the production settings)
+* To run the development server: `bin/run_dev_server.bash`
+* To run the full test suite: `bin/run_tests.bash`
+* To connect to the running Postgres instance, run `psql` or your client of choice as you would normally, on your host machine: `psql -h localhost -U safecast safecast_development`
+* To start the development container and open a shell inside it, so that you can run any command: `bin/run_shell.bash`
+  * To run the development server inside the shell, run `docker_bin/run_dev_server.bash`
+  * To run a single test inside the shell, run `docker_bin/run_test.bash <test identifier>`
+  * To run all tests inside the shell, run `docker_bin/run_test.bash spec`
+  * To run rubocop: `bundle exec rubocop`
+* You can also use `docker exec` to run additional commands in another shell session.
+  * `docker exec -i <Container ID> bundle exec rails server -b 0.0.0.0`
+  * `docker exec -i <Container ID> bundle exec rspec spec/models/user_spec.rb`
 
-You need to change this line
-```script_dir: /usr/local/share/postgis```
+When the development server is running, you can connect to [http://localhost:3000](http://localhost:3000) and log in with username `admin@safecast.org` and password `111111`.
 
-into this one:
-```script_dir: /usr/share/postgresql/9.5/contrib/postgis-2.2/```
-
-(be sure to adapt your postgresql version number and postgis version number - mine are 9.5 and 2.2)
-
-You have to change this line for both the development and test config (line 19 and 48)
-
-You can then run this command to avoid tracking the modificiation in the database.yml (and avoid pushing them in your next pull request - it would mess with other collaborators database settings).
-
-```sh
-git update-index --assume-unchanged config/database.yml
-
-```
-
-Now set up your local safecast databases:
-
-```
-bundle exec rake db:create db:structure:load
-bundle exec rake db:bootstrap
-RAILS_ENV=test bundle exec rake db:structure:load
-```
-
-Note that we don't use `db:test:prepare` here but instead use create/load under both the development and test environment. This is due to our use of postgis and structure.sql (as opposed to schema.rb).
-
-And now try running tests the tests
-
-```
-bundle exec rspec spec
-```
-
-Then start the server
-
-```
-bundle exec rails server
-```
-
-Once you run the `db:boostrap` task you should be able to login at http://localhost:3000/en-US/users/sign_in using username `admin@safecast.org` and password `111111`.
-
-## LibXML versions
-(never had this problem on my linux machine. but let's keep this part here, just in case)
-
-If you get a warning similar to "Nokogiri was built against LibXML" when running rake tasks, you should be able to fix it by doing the following:
-
-```
-gem uninstall -a nokogiri
-bundle config build.nokogiri --with-xml2-dir=/usr/local/opt/libxml2
-bundle install
-```
-
-This will ensure that bundler builds nokogiri against the libxml provided by homebrew.
+There appears to be an [issue with Docker and terminal history behavior](https://github.com/moby/moby/issues/33794) that comes up from time to time; a quick fix is to resize the terminal window, or to follow one of the suggestions in that issue's thread.
