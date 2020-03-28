@@ -25,7 +25,9 @@ Some shortcut scripts have been written to ease development.
 * To run the development server: `bin/run_dev_server.bash`
 * To run the full test suite: `bin/run_tests.bash`
 * To rebuild dependencies: `docker-compose build app`. Using `bundler install` directly inside a container instance will not create persistent changes.
-* To connect to the running Postgres instance, run `psql` or your client of choice as you would normally, on your host machine: `psql -h localhost -U safecast safecast_development`
+* To connect to the running Postgres instance, either:
+  * `docker-compose exec postgresql psql` to directly run the `psql` command inside the postgresql container
+  * Run `psql` or your client of choice as you would normally, on your host machine: `psql -h localhost -U safecast safecast_development`
 * To start the development container and open a shell inside it, so that you can run any command: `bin/run_shell.bash`
   * To run the development server inside the shell, run `docker_bin/run_dev_server.bash`
   * To run a single test inside the shell, run `docker_bin/run_test.bash <test identifier>`
