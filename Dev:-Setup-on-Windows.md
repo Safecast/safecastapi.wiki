@@ -1,4 +1,8 @@
-Just notes for now. Working on getting this set up still. Note if you're using Windows Pro you may be able to use the docker setup instructions instead of this doc.
+The best approach to development on Windows is either to use Docker or a virtualized Linux environment with Docker installed.
+
+If your CPU supports the VT-x extensions (most CPUs since 2010 do), then you can create a virtual Linux environment using, for instance, [VirtualBox](https://www.virtualbox.org/), and then follow the instructions in [Dev: Setup on Linux and OS X using Docker](https://github.com/Safecast/safecastapi/wiki/Dev:-Setup-on-Linux-and-OS-X-using-Docker).
+
+Otherwise, this is just notes for now. Working on getting this set up still. Note if you're using Windows Pro you may be able to use the docker setup instructions instead of this doc.
 
 # Requirements
 
