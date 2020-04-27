@@ -4,11 +4,11 @@
 
 Shows any issues which have the team's attention currently, used during the weekly sync to square up what people are working on.
 
-### [Shared Calendar](https://www.google.com/calendar/embed?src=c2NoYWZmZXIubWVfM2M0OWY5Z3VxZGNsdWJxa2NjaWt1ZTF0NmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
-
-To view or add the weekly sync to your calendar (or ask someone to add your email to the invite list).
-
 ### Old resources
+
+### [Shared Calendar (outdated)](https://www.google.com/calendar/embed?src=c2NoYWZmZXIubWVfM2M0OWY5Z3VxZGNsdWJxa2NjaWt1ZTF0NmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+
+We were using the shared calendar as well as Google Calendar meeting invites to manage the scheduling of our sync meetings, but they are too inflexible and don't allow multiple event owners.
 
 ### [Sync Meeting Notes](https://goo.gl/z5hrbA)
 
