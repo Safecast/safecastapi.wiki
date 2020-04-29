@@ -14,7 +14,7 @@ Follow the [docker-compose installation instructions](https://docs.docker.com/co
 
 ## Initialization
 
-The development and test databases need to be initialized; the development test database will also be pre-populated with a small amount of sample data.
+The development and test databases need to be initialized. The development database will be pre-configured with an `admin` user (see below, in "Development," for the default password).
 
 Run `bin/initialize_databases.bash` once to take care of this step.
 
