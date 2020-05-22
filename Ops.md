@@ -38,6 +38,16 @@ cd /var/app/current   # or /var/app/ondeck for any failed deployment assets
 bundle exec rails c   # or whatever command you need
 ```
 
+### Updating the configuration of a running environment from the command-line
+
+```
+eb config get prd && eb config get prd-wrk
+vi .elasticbeanstalk/saved_configs/prd*.cfg.yml
+eb config put prd && eb config put prd-wrk
+aws elasticbeanstalk update-environment --application-name api --environment-name safecastapi-prd-002 --template-name prd
+aws elasticbeanstalk update-environment --application-name api --environment-name safecastapi-prd-wrk-005 --template-name prd-wrk
+```
+
 ### Database performance
 
 As of May 2019, api.safecast.org is somewhat prone to problems due to database overloading.
