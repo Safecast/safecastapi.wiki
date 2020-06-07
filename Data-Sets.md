@@ -73,12 +73,16 @@ Each device is permitted to publish their own fields but here are some of the fi
 
 ### Kibana & Elasticsearch access
 
-Data that comes into ingest.safecast.org is also available in kibana & elasticsearch at:
+Data that comes into ingest.safecast.org is also available in kibana, available anonymously at:
+
+- http://kibana.safecast.cc/
+
+Or authenticated at:
 
 - https://03a7d5abd1d836ffe2772e95abc7dd25.us-west-2.aws.found.io:9243 - kibana UI
 - https://40ad140d461d810ac41ed710b5c7a5b6.us-west-2.aws.found.io:9243 - elasticsearch rest endpoint
 
-This system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
+Authenticated access requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
 
 ### Grafana access
 
