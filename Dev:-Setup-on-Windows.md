@@ -1,8 +1,12 @@
-The best approach to development on Windows is either to use Docker or a virtualized Linux environment with Docker installed.
+The best approach to development on Windows is either to use Docker, or a virtualized Linux environment with Docker installed.
 
-If your CPU supports the VT-x extensions (most CPUs since 2010 do), then you can create a virtual Linux environment using, for instance, [VirtualBox](https://www.virtualbox.org/), and then follow the instructions in [Dev: Setup on Linux and OS X using Docker](https://github.com/Safecast/safecastapi/wiki/Dev:-Setup-on-Linux-and-OS-X-using-Docker).
+If your CPU supports the VT-x extensions (most CPUs since 2010 do), then you can create a virtual Linux environment using, for instance, [VirtualBox](https://www.virtualbox.org/).
 
-Otherwise, this is just notes for now. Working on getting this set up still. Note if you're using Windows Pro you may be able to use the docker setup instructions instead of this doc.
+Once you have Docker and/or Linux working you can follow the instructions in [Dev: Setup on Linux and OS X using Docker](./Dev:-Setup-on-Linux-and-OS-X-using-Docker.md).
+
+The following goes over how to set up the app on native Windows environments.
+
+This is possible, but contributors don't usually work this way, so be ready for unexpected bugs or caveats.
 
 # Requirements
 
@@ -14,23 +18,33 @@ We request everyone (even direct contributors) fork the main repo and submit wor
 
 ## Postgres/Postgis
 
-Install Postgres from https://www.enterprisedb.com/downloads/postgres-postgresql-downloads, 9.3 should do the trick.
+Install Postgres from https://www.enterprisedb.com/downloads/postgres-postgresql-downloads, download the version listed in [Dockerfile.postgres](https://github.com/Safecast/safecastapi/blob/master/Dockerfile.postgres).
 
-Once the main installation is finished, use the "Stack Builder" tool to install the PostGIS bundle (2.2.3 for PostgreSQL 9.3 should work).
+Install all components of the main installer and set the superuser password to `postgres` or something you're sure you'll remember.
 
-Once that's done you need to add the bin directory to your system path (see https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/ for some info on how to edit it). The path you want to add will be something like `C:\Program Files\PostgreSQL\9.3\bin`
+Once the main installation finishes, open the "Stack Builder" tool to install the PostGIS 2.5 (under "Spatial Extensions") extension.
+
+## Elasticsearch
+
+Some tests will fail without Elasticsearch. Installation procedure on Windows TBD.
 
 ## Ruby
 
-Install ruby https://rubyinstaller.org/downloads/ make sure the version is at least the same minor (e.g., 2.2.X) version as what https://github.com/Safecast/safecastapi/blob/master/.ruby-version specifies.
+Download the version of Ruby listed in the [Gemfile](https://github.com/Safecast/safecastapi/blob/master/Gemfile#L3) from https://rubyinstaller.org/downloads/.
 
 ## NodeJS
 
-Install https://nodejs.org/en/download/ - rails needs this to compile some javascript code
+Install the latest version of NodeJS from https://nodejs.org/en/download/ - rails needs this to compile some javascript code
 
 ## Final check
 
-Once you have the pieces, open a terminal and ensure you can run basic commands.
+First you'll want to make sure you have all the new tools available in your path. See https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/ for some info on how to edit it.
+
+Ruby and Node should already be added, but you may need to add PostgreSQL and Git. The specific paths will vary a bit depending on what version you installed. When in doubt, try to tab-complete the path in a terminal to verify.
+
+![Edit environment variable window](./images/windows-edit-environment-variable-window.png)
+
+Finally open a new terminal and check that you can run all the tools.
 
 ```
 git --version
@@ -41,19 +55,24 @@ node --version
 
 # Configuration
 
+## Gems
+
+First `cd` into where you cloned the safecastpi repository.
+
+Then run `type Gemfile.lock` and note the verion under "BUNDLED WITH"
+
+```
+gem install bundler --version (VERSION FROM Gemfile.lock)
+bundle install
+```
+
+This will take some time as it downloads and installs all the libraries used in the application.
+
 ## DB
 
-Then you'll need to create a database user. You should have a tool called `pgAdmin` available in your start menu. Use that to add a `safecast` role with the password also set to `safecast` and specify it as a superuser.
+You'll need to create a database login for the app. You should have a tool called `pgAdmin` available in your start menu. Use that to add a `safecast` login, set the password to `safecast` and enable the Login and Superuser privileges.
 
-## Gemfile
-
-You may need some gemfile tweaks (to be added)
-
-Then try running `bundle`. This should set up the gems 
-
-## Db setup
-
-First copy the windows config over to the main location. Note, please don't check this in. At some point this file will be ignored but for now we just have to live with the outstanding changes.
+Then copy the windows config over to the main location. Note, please don't check this in. At some point `database.yml` may be ignored but for now we just have to live with the outstanding changes.
 
 ```
 copy config\database.yml.windows config\database.yml
@@ -71,7 +90,8 @@ bundle exec rake db:bootstrap
 ## Running tests
 
 ```
-bundle exec rspec spec
+# note: skipping rubocop due to some line ending issues
+bundle exec rspec
 ```
 
 Expect to see one failure involving a `/tmp` path. We'll fix this eventually but unfortunately the test isn't windows-compatible.
@@ -82,4 +102,10 @@ Expect to see one failure involving a `/tmp` path. We'll fix this eventually but
 bundle exec rails server
 ```
 
-And browse to http://localhost:3000
+Then open a browser to http://localhost:3000
+
+# Developing
+
+You will probably want some kind of an IDE to work in, for example https://vscodium.com/ (OSS build of https://code.visualstudio.com/).
+
+We won't cover the details in this document, but once you have some IDE set up you should be able to run things like specs and the webserver from the IDE rather than typing the commands.
