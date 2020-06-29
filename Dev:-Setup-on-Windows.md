@@ -42,7 +42,7 @@ First you'll want to make sure you have all the new tools available in your path
 
 Ruby and Node should already be added, but you may need to add PostgreSQL and Git. The specific paths will vary a bit depending on what version you installed. When in doubt, try to tab-complete the path in a terminal to verify.
 
-![Edit environment variable window](./images/windows-edit-environment-variable-window.png)
+![Edit environment variable window](./images/windows-edit-environment-variable.png)
 
 Finally open a new terminal and check that you can run all the tools.
 
