@@ -26,7 +26,9 @@ Once the main installation finishes, open the "Stack Builder" tool to install th
 
 ## Elasticsearch
 
-Some tests will fail without Elasticsearch. Installation procedure on Windows TBD.
+Download Elasticsearch from https://www.elastic.co/downloads/elasticsearch, then start the service.
+More in depth instructions can be found at https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html
+
 
 ## Ruby
 
@@ -52,6 +54,10 @@ psql --version
 ruby --version
 node --version
 ```
+Check that Elasticsearch is running with
+```
+Invoke-RestMethod http://localhost:9200
+```
 
 # Configuration
 
@@ -59,7 +65,7 @@ node --version
 
 First `cd` into where you cloned the safecastpi repository.
 
-Then run `type Gemfile.lock` and note the verion under "BUNDLED WITH"
+Then run `type Gemfile.lock` and note the version under "BUNDLED WITH"
 
 ```
 gem install bundler --version (VERSION FROM Gemfile.lock)
