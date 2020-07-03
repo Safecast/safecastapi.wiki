@@ -54,7 +54,7 @@ psql --version
 ruby --version
 node --version
 ```
-Check that Elasticsearch is running with
+Check that Elasticsearch is running with the following command in Powershell
 ```
 Invoke-RestMethod http://localhost:9200
 ```
