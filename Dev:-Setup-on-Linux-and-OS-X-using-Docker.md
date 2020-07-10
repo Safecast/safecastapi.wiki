@@ -41,4 +41,6 @@ Some shortcut scripts have been written to ease development.
 
 When the development server is running, you can connect to [http://localhost:3000](http://localhost:3000) and log in with username `admin@safecast.org` and password `111111`.
 
+To log in as a non-moderator, log in with username `user1@safecast.org` or `user2@safecast.org` and password `111111`
+
 There appears to be an [issue with Docker and terminal history behavior](https://github.com/moby/moby/issues/33794) that comes up from time to time; a quick fix is to resize the terminal window, or to follow one of the suggestions in that issue's thread.
