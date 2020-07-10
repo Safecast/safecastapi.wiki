@@ -26,7 +26,7 @@ Once the main installation finishes, open the "Stack Builder" tool to install th
 
 ## Elasticsearch
 
-Download Elasticsearch from https://www.elastic.co/downloads/elasticsearch, then start the service.
+Download Elasticsearch from https://www.elastic.co/downloads/elasticsearch, then start the service. This is not required, but some tests will fail without it.
 More in depth instructions can be found at https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html
 
 
@@ -108,7 +108,9 @@ Expect to see one failure involving a `/tmp` path. We'll fix this eventually but
 bundle exec rails server
 ```
 
-Then open a browser to http://localhost:3000
+Then open a browser to http://localhost:3000 You can then log in with username `admin@safecast.org` and password `111111`.
+
+There are also 2 non-moderator accounts with username `user1@safecast.org` and `user2@safecast.org` both with password `111111`
 
 # Developing
 
