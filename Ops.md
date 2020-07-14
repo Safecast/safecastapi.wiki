@@ -9,7 +9,7 @@
 * Terraform
   * [tfenv](https://github.com/tfutils/tfenv) is recommended as terraform versions will change over time
 * A configured `safecast` AWS profile (`aws configure --profile safecast`)
-* [`safecast\_deploy`](https://github.com/Safecast/safecast_deploy/) prerequisites satisfied
+* [`safecast_deploy`](https://github.com/Safecast/safecast_deploy/) prerequisites satisfied
 
 ### Creating new environments
 
@@ -46,7 +46,7 @@ aws elasticbeanstalk update-environment --application-name api --environment-nam
 aws elasticbeanstalk update-environment --application-name api --environment-name safecastapi-prd-wrk-005 --template-name prd-wrk
 ```
 
-To save these changes back to the configuration templates, use [`safecast\_deploy`](https://github.com/Safecast/safecast_deploy/)'s `save_configs` task.
+To save these changes back to the configuration templates, use [`safecast_deploy`](https://github.com/Safecast/safecast_deploy/)'s `save_configs` task.
 
 ### Database performance
 
@@ -136,7 +136,7 @@ Try to use the Terraform upgrade process first. These instructions are captured 
 
 ## Releasing a new version of api or ingest
 
-As long as the Ruby version or other dependencies don't need to be upgraded, release on the existing Elastic Beanstalk environments using [`safecast\_deploy`](https://github.com/Safecast/safecast_deploy/). Example:
+As long as the Ruby version or other dependencies don't need to be upgraded, release on the existing Elastic Beanstalk environments using [`safecast_deploy`](https://github.com/Safecast/safecast_deploy/). Example:
 
 ```
 ./deploy.py same_env api dev api-master-1038-e666c1461233c139d25ec5f75b72608f92cd4afb
@@ -196,7 +196,7 @@ You will also need to update the symbolic link that is created below this line:
 
 ### Creating the new environment
 
-Use [`safecast\_deploy`](https://github.com/Safecast/safecast_deploy/). You will need to update the Grafana dashboards as well. Example:
+Use [`safecast_deploy`](https://github.com/Safecast/safecast_deploy/). You will need to update the Grafana dashboards as well. Example:
 
 ```
 # First, pick the new ARN you want to deploy on
