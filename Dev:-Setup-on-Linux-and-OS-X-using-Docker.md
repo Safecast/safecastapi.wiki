@@ -44,3 +44,17 @@ When the development server is running, you can connect to [http://localhost:300
 To log in as a non-moderator, log in with username `user1@safecast.org` or `user2@safecast.org` and password `111111`
 
 There appears to be an [issue with Docker and terminal history behavior](https://github.com/moby/moby/issues/33794) that comes up from time to time; a quick fix is to resize the terminal window, or to follow one of the suggestions in that issue's thread.
+
+## Ports
+
+The docker-compose file exposes well-known ports on your host to make access easier:
+
+* `3000` for the Web server
+* `9200` for the Elasticsearch server
+* `5432` for the Postgres server
+
+In some cases, these may conflict with servers already running on your host. You can override the ports by exporting the following environment variables:
+
+* `SC_API_WEB_PORT`
+* `SC_API_ELASTIC_PORT`
+* `SC_API_POSTGRES_PORT`
