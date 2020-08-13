@@ -1,7 +1,5 @@
 ## Key resources
 
-### 
-
 ### [API Team project board](https://github.com/orgs/Safecast/projects/6)
 
 Shows any issues which have the team's attention currently, used during the weekly sync to square up what people are working on.
