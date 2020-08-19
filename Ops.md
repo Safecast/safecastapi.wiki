@@ -32,9 +32,10 @@ If you need to run any rails commands to debug anything you can do this:
 
 ```
 rake ssh_dev          # or prd
-cd /var/app/current   # or /var/app/ondeck for any failed deployment assets
-bundle exec rails c   # or whatever command you need
+sudo -u webapp bash -lc 'cd /var/app/current; rails c' # or whatever command you need, or use /var/app/ondeck for any failed deployment assets
 ```
+
+You can also run `rails c` as root but be careful about writing files or the app might fail to start due to permissions problems.
 
 ### Updating the configuration of a running environment from the command-line
 
