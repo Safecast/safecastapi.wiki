@@ -30,3 +30,5 @@ Comment on it with your thoughts, open a [pull request](https://help.github.com/
 Our wiki [home page](https://github.com/Safecast/safecastapi/wiki) has a clickable infrastructure diagram that can be helpful in learning more about how the system works.
 
 We also coordinate a fair bit over slack. Email sean@safecast.org for access to that. He can also add you to the github org so you can start assigning issues to yourself.
+
+And finally check out the [Project Management](https://github.com/Safecast/safecastapi/wiki/Project-Management) page a link to our shared calendar and planning board.
