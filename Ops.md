@@ -206,3 +206,11 @@ Use [`safecast_deploy`](https://github.com/Safecast/safecast_deploy/). You will 
 ./deploy.py <app> <env> <version> <arn>
 ./deploy.py update_grafana <app>
 ```
+
+## Running manual export scripts
+
+Make sure to run as `webapp` and source the cron environment first so you can access the db.
+
+```
+sudo -u webapp bash -lc 'cd /var/app/current; source ./cron/cron_env.sh; ./script/manual_exports/dump_measurements_ios_periods.sh'
+```
