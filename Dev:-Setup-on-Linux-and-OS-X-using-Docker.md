@@ -58,3 +58,35 @@ In some cases, these may conflict with servers already running on your host. You
 * `SC_API_WEB_PORT`
 * `SC_API_ELASTIC_PORT`
 * `SC_API_POSTGRES_PORT`
+
+## Mac variant setup
+
+This is the setup that Mat uses. Keeping ruby & the psql client local to the OS avoids the need to docker exec for basic script testing. It also makes it easy to attach a debugger to the local ruby runtime.
+
+### Installing Ruby
+
+[rbenv](https://github.com/rbenv/rbenv) is recommended to get a specific ruby version.
+
+Once it's set up you can install the required ruby version by running:
+
+```sh
+rbenv install $(cat .ruby-version)
+```
+
+Then rbenv should automatically switch to the proper version when you `cd` into the project directory.
+
+**NOTE:** If this is the first time you're installing ruby and related gems, you may also need to run this to install the xcode command line tools. These will be used to compile some gems which include native extensions.
+
+```
+xcode-select --install
+```
+
+### Installing PostgreSQL client
+
+Download the [Postgres.app](https://postgresapp.com/) and move it to the Applications folder. The Postgres app comes preinstalled with PostGIS.
+
+You'll want to add `psql` to your path. Add something like this to your shell:
+
+```
+export PATH="/Applications/Postgres.app/Contents/Versions/latest/bin:${PATH}"
+```
