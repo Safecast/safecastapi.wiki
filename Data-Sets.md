@@ -98,6 +98,15 @@ We also have a publicly accessible postgres replica available at ingest-replica1
 
 This system requires an account to access but anyone is welcome. Please email [mat@schaffer.me](mailto:mat@schaffer.me) to request an account.
 
+Once you have a login you can access the database via:
+
+```
+ ❯ psql -h ingest-replica1.prd.safecast.cc -U your_user_name safecast
+Password for user your_user_name:
+```
+
+See https://github.com/Safecast/ingest/blob/master/db/structure.sql for schema information. All measurements are initially stored into the `measurements` table.
+
 ### SNS push
 
 All ingest data also feeds through this [AWS SNS](https://aws.amazon.com/sns/) topic:
