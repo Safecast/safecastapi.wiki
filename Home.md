@@ -8,4 +8,4 @@ Here's a rough diagram of how the data system works:
 
 For more details see our [Infrastructure Google Doc](https://docs.google.com/presentation/d/18RDRvmfqSg3fvxhU4Aw4yKs_9OdHCTBfR-Ace7KrmpI/edit?usp=sharing)
 
-For details on how to download data, see our [Data Sets](Data-Sets.md) wiki page.
+For details on how to download data, see our [Data Sets](Data-Sets) wiki page.
