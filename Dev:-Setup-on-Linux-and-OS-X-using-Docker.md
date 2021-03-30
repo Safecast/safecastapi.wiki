@@ -20,6 +20,12 @@ The development and test databases need to be initialized. The development datab
 
 Run `bin/initialize_databases.bash` once to take care of this step.
 
+You may get the error message `ERROR: Couldn't find env file: /home/username/safecastapi/aws-cli.env`. To solve this, you can generate this file with `aws-vault` by running `$ aws-vault exec safecast --no-session -- env | grep --color=no '^AWS_' > aws-cli.env`.
+
+If you do not have the AWS login credentials, the command will fail with the error message `aws-vault: error: exec: Error getting temporary credentials: profile safecast: credentials missing`. 
+
+It will anyway create an empty `aws-cli.env` file that allows you to run `bin/initialize_databases.bash` without any errors and get the API app up and running.
+
 ## Development
 
 Some shortcut scripts have been written to ease development.
