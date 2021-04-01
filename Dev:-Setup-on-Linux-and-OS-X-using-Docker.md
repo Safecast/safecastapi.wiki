@@ -18,6 +18,8 @@ Follow the [docker-compose installation instructions](https://docs.docker.com/co
 
 The development and test databases need to be initialized. The development database will be pre-configured with an `admin` user (see below, in "Development," for the default password).
 
+Open terminal and go to the folder where the safecastapi files (downloaded from GitHub) are located.
+
 Run `bin/initialize_databases.bash` once to take care of this step.
 
 You may get the error message `ERROR: Couldn't find env file: /home/username/safecastapi/aws-cli.env`. 
