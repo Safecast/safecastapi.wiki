@@ -11,5 +11,6 @@
 
 ## Past examples
 
+* https://github.com/Safecast/safecastapi/pull/798 (From 5.2 to 6.0)
 * https://github.com/Safecast/safecastapi/pull/658 (From 4.2 to 5.2)
 * https://github.com/Safecast/safecastapi/pull/498 (From 4.1 to 4.2)
