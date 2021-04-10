@@ -37,7 +37,7 @@ It will anyway create an empty `aws-cli.env` file that allows you to run `bin/in
 
 Some shortcut scripts have been written to ease development.
 
-* disable or stop postgressql server if you have it running locally. Docker can not get start it's posgressql server if one is already running locally.
+* disable or stop postgressql server if you have it running locally. Docker can not start it's posgressql server if one is already running locally.
 * To run the development server: `bin/run_dev_server.bash`
 * To run the full test suite: `bin/run_tests.bash`
 * To rebuild dependencies: `docker-compose build app`. Using `bundler install` directly inside a container instance will not create persistent changes.
