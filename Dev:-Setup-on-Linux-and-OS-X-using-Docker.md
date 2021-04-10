@@ -6,11 +6,13 @@ In order to make it easier to get started and to troubleshoot environment issues
 
 ### Docker
 
+The following diagram shows the block layout how the docker container is connected to the local environment and to GitHub.
+
 Follow the [Docker Engine community edition instructions for your operating system](https://docs.docker.com/install/).
 
 On Linux, in order to interact with Docker without using `sudo`, you will need to add yourself to the `docker` group, then log out and log back in: `sudo usermod --append --groups docker <your user name>`
 
-### docker-compose
+### Docker-compose
 
 Follow the [docker-compose installation instructions](https://docs.docker.com/compose/).
 
