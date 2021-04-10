@@ -7,7 +7,7 @@ In order to make it easier to get started and to troubleshoot environment issues
 ### Docker
 
 The following diagram shows the block layout how the docker container is connected to the local environment and to GitHub.
-
+![Dev Docker setup](https://github.com/Safecast/safecastapi/blob/device-stories-rob/Dev%20safecast%20docker%20setup.svg)
 Follow the [Docker Engine community edition instructions for your operating system](https://docs.docker.com/install/).
 
 On Linux, in order to interact with Docker without using `sudo`, you will need to add yourself to the `docker` group, then log out and log back in: `sudo usermod --append --groups docker <your user name>`
