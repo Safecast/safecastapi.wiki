@@ -8,7 +8,7 @@ We also need to do a lot of work at the data tier. Postgres with Postgis ([intro
 
 Finally most everything is deployed on AWS, so knowledge of working with that platform will be beneficial.
 
-Of course you can learn as you go, so if you don't have background in these that's okay too. Just plan to be learning for a bit. :)
+If you don't have background in these that's okay too. Just plan to be learning for a bit. :)
 
 ## Getting started
 
