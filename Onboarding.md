@@ -1,4 +1,4 @@
-You want to help out with Safecast? Awesome! 👍
+You want to help out with Safecast? Awesome! 🧡 
 
 ## Things to know
 
