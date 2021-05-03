@@ -2,13 +2,9 @@ You want to help out with Safecast? Awesome! 👍
 
 ## Things to know
 
-A good portion of our data processing code at Safecast is in Ruby on Rails. Being familiar with that is a good place to start. [This course](https://www.coursera.org/learn/ruby-on-rails-intro) has been beneficial for new joiners in the past.
+A good portion of our data processing code at Safecast is in Ruby on Rails. Being familiar with that is a good place to start. [The getting started guide](https://guides.rubyonrails.org/getting_started.html) might be a good place to start.
 
-Note that you don't have to pay for the course, just click the "Audit" link at the bottom of the sign up dialog.
-
-![Coursera Audit link](./images/coursera-audit-link.png)
-
-The real work for a lot of the problems we solve happens at the data tier. With the main DB being Postgres with Postgis for geo data processing. You'll want to start researching those a bit as well.
+We also need to do a lot of work at the data tier. Postgres with Postgis ([intro](https://postgis.net/workshops/postgis-intro/)) and Elasticsearch ([definitive guide](https://www.elastic.co/guide/en/elasticsearch/guide/master/index.html)) are our main databases. You'll want to to start getting familiar with those as well, but you can probably learn as you go.
 
 Finally most everything is deployed on AWS, so knowledge of working with that platform will be beneficial.
 
