@@ -17,7 +17,7 @@ First, get the main API app up and running for yourself using one of these docs 
 - https://github.com/Safecast/safecastapi/wiki/Dev:-Setup-on-Linux-and-OS-X-using-Docker
 - https://github.com/Safecast/safecastapi/wiki/Dev:-Setup-on-Windows
 
-Then have a look at our "[help wanted](https://github.com/Safecast/safecastapi/issues?q=is%3Aissue+is%3Aopen+label%3Ahelp-wanted)" issues to see if there's anything that strikes your fancy.
+Then have a look at our "[Help Wanted](https://github.com/Safecast/safecastapi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Help+Wanted%22)" issues to see if there's anything that strikes your fancy.
 
 Comment on it with your thoughts, open a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) with a proposed fix.
 
