@@ -53,3 +53,9 @@ Looks like starting with v4, psych doesn't allow aliases which the DB config use
 ### db setup
 
 `rake db:create` doesn't seem to be working. Trying postgres built in commands to create a safecast superuser.
+
+```
+createuser -s safecast
+```
+
+did the trick to get the db created. No postgis though so will need to work how how to install that.
