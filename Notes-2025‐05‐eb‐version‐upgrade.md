@@ -92,3 +92,5 @@ wrong number of arguments (given 2, expected 1)
 ```
 
 attempting to call `post(*)` or get. Looks like the rspec integration tests now expect slightly different args. I tried claude, but that just landed me in getting all HTML responses.
+
+Work so far is on https://github.com/Safecast/safecastapi/pull/1035
