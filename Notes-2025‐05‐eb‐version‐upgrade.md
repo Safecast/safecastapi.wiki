@@ -59,3 +59,36 @@ createuser -s safecast
 ```
 
 did the trick to get the db created. No postgis though so will need to work how how to install that.
+
+```
+brew install postgis
+```
+
+installed a _lot_ of stuff, but seemed to do the trick. Was able to create & load after that:
+
+```
+bundle exec rake db:create
+bundle exec rake db:structure:load
+```
+
+### ES
+
+also needed to have ES running for the tests
+
+```
+docker compose up -d elasticsearch
+```
+
+### rspec mock
+
+Ran into https://github.com/rspec/rspec-mocks/issues/1446 so locked rspec-mock. Repo is deprecated. Looks like it's a monorepo now https://github.com/rspec/rspec/tree/main/rspec-mocks
+
+### rspec integrations
+
+seeing a lot of this
+
+```
+wrong number of arguments (given 2, expected 1)
+```
+
+attempting to call `post(*)` or get. Looks like the rspec integration tests now expect slightly different args. I tried claude, but that just landed me in getting all HTML responses.
