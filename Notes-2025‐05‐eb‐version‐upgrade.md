@@ -49,3 +49,7 @@ Psych::AliasesNotEnabled:
 ```
 
 Looks like starting with v4, psych doesn't allow aliases which the DB config uses. Pinned back to `~>3.3`.
+
+### db setup
+
+`rake db:create` doesn't seem to be working. Trying postgres built in commands to create a safecast superuser.
