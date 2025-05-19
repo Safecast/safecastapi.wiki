@@ -4,14 +4,32 @@ Beanstalk env safecastingest-prd-wrk-004 got unintentionally upgraded to ruby 3.
 
 First I'm trying to leave most of the gems in place but update the ruby.
 
-PG dependency resolved with
+### pq
+
+pq dependency resolved with
 
 ```
 brew install postgresql@17
 bundle config build.pg --with-pg-config=/opt/homebrew/bin/pg_config-17
 ```
 
-Then had to add a bunch of gems for stuff removed from ruby stdlib in 3.4
+to use this db I did
+
+```
+brew services start postgresql@17
+```
+
+and added this to envrc
+
+```
+export PATH="/opt/homebrew/opt/postgresql@17/bin:$PATH"
+```
+
+### gems for stdlib removal
+
+Then had to add a bunch of gems for stuff removed from ruby stdlib in 3.4. See additions to gemfile
+
+### Rubocop
 
 next RuboCop
 
@@ -22,7 +40,7 @@ Supported versions: 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 3.0, 3.1, 3.2, 3.3
 
 rubycop was mostly fixed with `rubocop -A` on new version. Changes look safe enough.
 
-Next is 
+### Psych
 
 ```
 Psych::AliasesNotEnabled:
@@ -30,4 +48,4 @@ Psych::AliasesNotEnabled:
   Alias parsing was not enabled. To enable it, pass `aliases: true` to `Psych::load` or `Psych::safe_load`.
 ```
 
-Looks like starting with v4, psych doesn't allow aliases which the DB config uses.
+Looks like starting with v4, psych doesn't allow aliases which the DB config uses. Pinned back to `~>3.3`.
