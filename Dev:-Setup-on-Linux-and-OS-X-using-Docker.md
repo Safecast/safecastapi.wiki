@@ -104,3 +104,9 @@ You'll want to add `psql` to your path. Add something like this to your shell:
 ```
 export PATH="/Applications/Postgres.app/Contents/Versions/latest/bin:${PATH}"
 ```
+
+Draft: homebrew version
+
+```
+brew install postgresql@17
+```
