@@ -108,3 +108,10 @@ Ended up updating to docker buildx, got things basically passing. Next is sortin
 Got things working after applying the iam updates that I figured out for ingest: https://github.com/Safecast/infrastructure/pull/46
 
 Now working on eb script updates. These should be mostly copyable from https://github.com/Safecast/ingest/pull/120
+
+## 2025-05-24
+
+All of the critical ebextenions seems to have worked. I commented out a few that didn't, most notably log file collection. Will have to sort that out later.
+
+I also removed yarn, but it's unclear if the app still requires that. It might for web serving.
+
