@@ -105,4 +105,4 @@ Working on `.circleci/Dockerfile` using `export DOCKER_DEFAULT_PLATFORM=linux/am
 
 Ended up updating to docker buildx, got things basically passing. Next is sorting out eb packaging
 
-
+Got things working after applying the iam updates that I figured out for ingest: https://github.com/Safecast/infrastructure/pull/46
