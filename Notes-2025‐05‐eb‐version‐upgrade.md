@@ -94,3 +94,15 @@ wrong number of arguments (given 2, expected 1)
 attempting to call `post(*)` or get. Looks like the rspec integration tests now expect slightly different args. I tried claude, but that just landed me in getting all HTML responses.
 
 Work so far is on https://github.com/Safecast/safecastapi/pull/1035
+
+## 2025-05-22
+
+Got tests working with a little bit of parameter handling. Also pushed updates to fix warnings.
+
+Next need to get CI working.
+
+Working on `.circleci/Dockerfile` using `export DOCKER_DEFAULT_PLATFORM=linux/amd64` to force amd64 on docker build.
+
+Ended up updating to docker buildx, got things basically passing. Next is sorting out eb packaging
+
+
